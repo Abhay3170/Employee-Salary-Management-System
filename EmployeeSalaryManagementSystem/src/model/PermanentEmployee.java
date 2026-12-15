@@ -2,7 +2,7 @@ package model;
 
 import exception.InvalidEmployeeDataException;
 
-/** HRA 20%, DA 10%, TA 2000, PF 12%, tax 5% of gross above 50000. */
+/** HRA 20%, DA 10%, TA 2000, PF 12%, tax 5% of gross above 50000... */
 public class PermanentEmployee extends Employee {
     public PermanentEmployee(int id, String name, String department, String designation, double basicSalary)
             throws InvalidEmployeeDataException {
