@@ -8,7 +8,7 @@ public class PermanentEmployee extends Employee {
             throws InvalidEmployeeDataException {
         super(id, name, department, designation, basicSalary);
     }
-
+// comment added
     @Override
     public SalaryDetails calculateSalary() {
         double basic = getBasicSalary();
