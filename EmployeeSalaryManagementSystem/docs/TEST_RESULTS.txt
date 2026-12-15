@@ -1,0 +1,33 @@
+PASS  Permanent net, taxed
+PASS  Permanent net, untaxed
+PASS  Contract net, taxed
+PASS  No tax just below gross 50000
+PASS  Tax applies just above gross 50000
+PASS  Intern net is stipend + 500
+PASS  Rejects ID 0
+PASS  Rejects negative salary
+PASS  Rejects NaN salary
+PASS  Rejects comma in name
+PASS  Rejects duplicate ID
+PASS  Reports missing ID
+PASS  Records survive reload
+PASS  Undo restores deleted record
+PASS  Bulk increment with bad ID fails
+PASS  ...and changes nothing
+PASS  Increment of 10 percent applied
+PASS  Department spelling reused
+PASS  CSV keeps good rows and reports bad ones
+PASS  Multithreaded total is exact
+PASS  Producer-consumer writes every slip
+PASS  Auto-backup writes changed records
+PASS  Auto-backup stops when interrupted
+PASS  Top earner is highest paid
+PASS  Search ignores case
+PASS  Department total matches overall total
+PASS  Preview changes nothing
+PASS  Search matches department
+PASS  Accepts CSV with byte order mark
+PASS  Failed save is reported
+PASS  ...and earlier saves are rolled back
+
+31 passed, 0 failed

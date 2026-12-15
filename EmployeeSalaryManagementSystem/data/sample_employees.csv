@@ -1,0 +1,9 @@
+id,type,name,department,designation,basicSalary
+101,PERMANENT,Aarav Sharma,IT,Software Engineer,55000
+102,PERMANENT,Priya Verma,HR,HR Manager,48000
+103,CONTRACT,Rohan Gupta,IT,QA Analyst,42000
+104,CONTRACT,Simran Kaur,Finance,Accountant,60000
+105,INTERN,Kabir Singh,IT,Trainee,15000
+106,PERMANENT,Neha Bansal,Finance,Finance Lead,72000
+107,INTERN,Ananya Rao,HR,Trainee,12000
+108,PERMANENT,Vikram Mehta,Sales,Sales Executive,35000
