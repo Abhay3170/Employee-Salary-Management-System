@@ -26,7 +26,7 @@ import service.EmployeeManager;
 import service.ReportService;
 import util.InputHelper;
 
-/** Console menu. Run from the project root so that relative paths resolve.  */
+/** Console menu. Run from the project root so that relative paths resolve.  ....*/
 public class Main {
     private static final InputHelper input = new InputHelper(new Scanner(System.in));
     private static EmployeeManager manager;
